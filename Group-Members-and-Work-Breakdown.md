@@ -5,12 +5,6 @@
 **Sean Mackey**,
 **Yao Yu**
 
-### Mar 13 - 17
-  - 
-  - 
-  - 
-  - 
-
 ###  Mar 13
   - Wiki
 
