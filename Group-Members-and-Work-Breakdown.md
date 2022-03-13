@@ -9,9 +9,9 @@
   - Wiki
 
 ### Day 1
-  - Auth
-  - Css styling Session Form (add reset file)
-  - research what technologies to set photos as states background
+  - Auth()
+  - Css styling Session Form (add reset file)()
+  - research what technologies to set photos as states background(all team)
 
 ### Day 2
   - setup schema
