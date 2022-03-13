@@ -6,4 +6,6 @@ MapStateToPost is webpage with a back end built on MongoDB to save user auth and
   ##### Backend: MongoDB/Express
   ##### Frontend: React
   ##### Frontend: Css
+  ##### Technology: Aws
+
 
