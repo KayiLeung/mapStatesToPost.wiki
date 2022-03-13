@@ -1,15 +1,11 @@
 ## Functionality & MVP
-
-   - [ ] Chrome extension with landing page in new tab for login 
-   - [ ] User authorization: sign up and log in
-   - [ ] Saving of user browsing data to database
-   - [ ] Interactive web page with data visualization of user browsing history
-   - [ ] Display popups with capsule information about links when clicking on a node in the visualization
-   - [ ] Search functionality of web page nodes
-   - [ ] Production README
-
+   - [ ] User authorization: sign up, log in and log out
+   - [ ] “Map” - at the very least at the level of a city 
+   - [ ] Upload picture to post 
+   - [ ] User journal page
+   - [ ] Comment on posts
 
 #### Bonus Features
-   - [ ] Note functionality within data visualization feature
-   - [ ] Chrome Extension that visualizes data as a folder tree structure
-   - [ ] Hosted on Chrome marketplace
+   - [ ] Interactive map - click to take to a page of that location w/ posts of that location 
+   - [ ] Pages with locations/states 
+   - [ ] Button to plan/book trip to a certain state.(CRUD)
